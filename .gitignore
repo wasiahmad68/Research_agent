@@ -1,0 +1,21 @@
+
+# Python
+*.py[cod]
+*.so
+__pycache__/
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# System Files
+.DS_Store
+
+# Docker
+Dockerfile.dev
